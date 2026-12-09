@@ -325,3 +325,8 @@ every 30 seconds, independent of RPC traffic. Shutdown stops the emitter.
 This is process telemetry, not an MCP readiness check. Set
 `MCP_TELEMETRY_LOSS_ALERT=true` to opt into platform operator alerts for lost
 heartbeats; customer performance webhook settings are separate.
+
+## Hosting & benchmarks
+
+- [Remote MCP server hosting compared across 8 platforms (reproducible matrix)](https://gregale.dev/research/mcp-server-hosting-matrix-2026-12-09) ([reproduction kit](https://github.com/gregale-dev/benchmarks/tree/main/mcp-server-hosting-matrix-2026-12-09))
+- [How to host a remote MCP server in 2026](https://gregale.dev/articles/mcp-server-hosting)
